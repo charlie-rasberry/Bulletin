@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Create Post</title>
+    <link rel='stylesheet' href='/css/style.css'>
+</head>
+<body>
+    <div class='container'>
+        <h1>Create New Post</h1>
+        <form method='POST' action='create_post.cgi' accept-charset="UTF-8">
+            <label>Title:</label><br>
+            <input type='text' name='title' maxlength='255' required><br><br>
+            <label>Description:</label><br>
+            <textarea name='description' rows='10' cols='50' required></textarea><br><br>
+            <input type='submit' value='Create Post'><br><br>
+            <a href='/cgi-bin/view_posts.cgi'>Cancel</a>
+        </form>
+    </div>
+</body>
+</html>
